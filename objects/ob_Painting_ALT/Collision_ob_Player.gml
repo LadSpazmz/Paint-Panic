@@ -4,6 +4,10 @@ if (!Cleaning && !Clean && ob_Player.press_up && ob_Player.state == states.norma
 	meter.line_x = -115;
 	meter.marker_x = -115;
 	meter.place = 3;
+	meter.index1 = choose(0,1,2);
+	meter.index2 = choose(0,1,2);
+	meter.index3 = choose(0,1,2);
+	presstimer = 12;
 
 	with(ob_Camera)
 	{

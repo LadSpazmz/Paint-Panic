@@ -27,10 +27,17 @@ if (Cleaning)
 		target = other;
 	}
 
-	draw_sprite_ext(sp_Painting_FixMatch, meter.index1, meter.x, meter.y, 1, 1, 0, c_white, 1);
-	draw_sprite_ext(sp_Painting_FixMatch, meter.index2, meter.x2, meter.y, 1, 1, 0, c_white, 1);
-	draw_sprite_ext(sp_Painting_FixMatch, meter.index3, meter.x3, meter.y, 1, 1, 0, c_white, 1);
-	draw_sprite_ext(sp_Painting_FixMatch, meter.arrowindex, meter.arrowselect, meter.y - 35, 1, 1, 0, c_white, 1);
+	draw_sprite_ext(sp_Painting_FixMatch, meter.index1, meter.x - 15, meter.y + meter.up1, 1, 1, meter.angle1, c_white, 1);
+	draw_sprite_ext(sp_Painting_FixMatch, meter.index2, meter.x2 - 15, meter.y + meter.up2, 1, 1, meter.angle2, c_white, 1);
+	draw_sprite_ext(sp_Painting_FixMatch, meter.index3, meter.x3 - 15, meter.y + meter.up1, 1, 1, meter.angle3, c_white, 1);
+	draw_sprite_ext(sp_Painting_FixMatchArrow, meter.arrowindex, meter.arrowselect, meter.y - 35, .5, .5, 0, c_white, 1);
+
+	timer += 1;
+	meter.angle1 = (dsin(timer + 470) * 7.5);
+	meter.angle2 = (dsin(timer - 470) * 2.5);
+	meter.angle3 = (dsin(timer + 470) * 5);
+	meter.up1 = (dsin(timer + 470) * 7.5);
+	meter.up2 = (dsin(timer - 470) * 7.5);
 
 	if (meter.arrowselect == meter.x)
 	{
