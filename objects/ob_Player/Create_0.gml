@@ -70,9 +70,3 @@ player_states[states.noclip] = sc_Player_Noclip
 PaintingFinishTimer = 0;
 
 #endregion STATES
-
-#region BEAT
-
-timerBeat = 0;
-
-#endregion BEAT
